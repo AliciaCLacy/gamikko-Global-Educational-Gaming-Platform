@@ -33,7 +33,7 @@ Developed by Alicia C. Lacy, this engine powers emotional feedback and adaptive 
 - Layered narrative responses
 - Integration with curriculum modules and student profiles
 
----
+-
 
 ## 🌐 Meta & Azure Integration
 
