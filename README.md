@@ -64,5 +64,5 @@ We welcome educators, developers, and artists to contribute to Goddess Myriad’
 
 ## 📜 License
 
-This project is protected under Alicia C. Lacy’s authorship. All rights reserved. For licensing inquiries, contact: developer Alicia Lacy notableradio@icloud.com
+Licensing Exclusive & Non Exclusive belong to Alicia C Lacy All rights reserved. 
 
